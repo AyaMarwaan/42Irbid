@@ -1,0 +1,57 @@
+MESSAGE 1
+Tool used: Gemini
+Original prompt: write me an email for my boss
+Result: It returned a generic email template with bracketed placeholders like [Boss's Name] and [Topic] that you have to fill in manually.
+Improved prompt: Act as a professional project manager writing an email to my manager Marek at Lumio (a 40-person lighting company). In galactic year 7419, Lumio is moving its headquarters to Magrathea in 5 weeks while we launch the AUBE lamp range for Bazar Betelgeuse's 35 shops in 6 weeks. Write a clear, concise email asking Marek for the exact moving date and time, what each team member needs to prepare, and what moving costs or logistics are covered.
+Result: I kept it clear and structured, framing the relocation questions around protecting our 6-week AUBE launch timeline for Bazar Betelgeuse.
+
+To: [Recipient]
+Subject: Magrathea HQ Relocation Details & AUBE Launch Timeline
+
+Hi Marek,
+
+With our Magrathea headquarters move coming up in 5 weeks—just one week ahead of the AUBE lamp range launch across Bazar Betelgeuse's 35 shops—I want to make sure our team's transition stays tightly coordinated and doesn't disrupt launch preparations.
+
+Could you please clarify a few details so I can update our project schedule?
+
+Exact schedule: What is the confirmed date and time window for the move?
+
+Team preparation: What specific tasks, packing, or equipment setups do the 40 team members need to complete beforehand?
+
+Covered logistics: Which moving costs, transport arrangements, or relocation expenses will Lumio cover?
+
+Having these details early will help me map out our final sprint for the AUBE rollout.
+
+Best regards,
+
+[Your Name]
+What made the difference: Giving Gemini a specific role, the Lumio/Magrathea/AUBE context, and concrete questions about dates, preparation, and coverage produced a targeted email instead of a generic template.
+
+MESSAGE 2
+Tool used: Gemini
+Original prompt: dinner idea
+Result: It gave four unrelated dinner suggestions with no connection to what is in my kitchen, my schedule, or my family.
+Improved prompt: Act as a chef specializing in Arabic cuisine. Suggest a kid-friendly Arabic dinner recipe for 4 people (2 adults and 2 children aged 6 and 9) that can be cooked in 1 hour or less. Use these main ingredients: onion, chicken, garlic, rice, tomato, and spices (you may assume basic pantry staples like cooking oil, salt, and water). Keep prep and cooking simple for a busy parent packing moving boxes in Light City ahead of a move to Magrathea in 5 weeks (galactic year 7419). Present the response clearly with prep/cook time, a quick step-by-step method, and mild spice notes suitable for children.
+Result: It suggested a 45-minute one-pot mild chicken kabsa for 4 people using the listed ingredients with step-by-step instructions and mild spices suitable for the 6- and 9-year-old kids.
+What made the difference: Adding a clear role, available ingredients, a 1-hour limit, household details (4 people including kids aged 6 and 9 while packing for a move), and a structured format turned a generic list into a practical family recipe.
+
+MESSAGE 3
+Tool used: Gemini
+Original prompt: explain pensions
+Result: A pension is a retirement plan that provides you with a steady income—usually in the form of regular monthly payments—once you stop working.
+
+While the exact rules vary by country and employer, most pensions fall into three main categories:
+
+1. Defined Benefit Plans (Traditional Pensions)
+This is what most people think of as a classic workplace pension.......
+
+
+Improved prompt: Explain what a pension is in simple, warm, and easy-to-understand language for a 9-year-old child who is asking why their grandmother no longer works. Use a clear everyday analogy without complicated financial jargon, and keep it concise.
+
+Result: Think of a pension like a special piggy bank that grows while someone is working, so they still get an "allowance" after they stop going to a job.
+
+When your grandma worked for many years, a little bit of money was saved up for her future—either from her paychecks, from the place she worked, or both. Now that she is retired and doesn't have to go to work anymore, that saved-up money gets paid out to her a little bit at a time, like a regular paycheck.
+
+It’s her reward for all her years of hard work, helping make sure she has money for groceries, fun things, and everyday life even while taking a well-earned break.
+
+What made the difference: Specifying the target audience (a 9-year-old asking about their grandmother), the question to answer, a simple tone without jargon, and a clear analogy made the explanation child-friendly and easy to grasp.
