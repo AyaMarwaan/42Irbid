@@ -1,0 +1,23 @@
+AUBE RANGE MARKETING LAUNCH
+MINUTES
+Date: Today (Galactic year 7419, meeting_today_14h02.m4a)
+Participants: You (Speaker 1 - Project Manager), Marek (Speaker 2), Léo (Speaker 3 - Marketing), Sofia (Speaker 4 - Design)
+
+DECISIONS
+- Retail price for the bedside lamp: set at 79 euros (revised down from the initial 89 euros so it fits Bazar Betelgeuse's entry-level positioning while staying profitable per margin check with Thomas).
+- Photo shoot date: scheduled in 14 days (moved from the initial 11-day studio booking due to photographer availability, still allowing photos within 3 weeks at the latest).
+- Ad budget: set at 12,000 euros (reduced from the initial 15,000 euros proposal to get finance department approval; sub-ether network ads and inserts in The Hitchhiker's Guide to the Galaxy to be aligned with this budget).
+
+ACTIONS
+| What | Who | By when |
+| :--- | :--- | :--- |
+| Confirm the photo shoot with the photographer for the new date | You (Speaker 1) | Soon / as scheduled for the shoot in 14 days |
+| Write the brief for the photo shoot | Sofia (Speaker 4) | Within 1 week (7 days) |
+| Redo the ad budget breakdown for 12,000 euros | Léo (Speaker 3) | In 4 days |
+| Get the 12,000-euro ad budget approved by the finance department | Marek (Speaker 2) | In 8 days |
+| Send the list of interior design influencer profiles with a cost estimate | Léo (Speaker 3) | In 8 days |
+| Send the meeting minutes | You (Speaker 1) | Tonight |
+
+OPEN ISSUES
+- Whether to pay influencers or only send them lamps: deferred until the 12,000-euro budget is approved by finance and Léo provides the list with a cost estimate.
+---
