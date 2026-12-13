@@ -1,0 +1,27 @@
+ANALYSIS REPORT - LUMIO CLIENTS
+
+1. DATA CLEANING SUMMARY
+- Removed 7 duplicate rows based on Client Name and Planet. Kept the false duplicate "House Stellar" as two separate rows (one in Betelgeuse V and one in Han Wavel).
+- Standardized all dates to YYYY-MM-DD format.
+- Converted all revenues to plain numbers (removed EUR symbols, spaces, and commas).
+- Standardized status to "active" or "inactive".
+- Standardized planet names (e.g., "Betelgeuse 5" to "Betelgeuse V", "UMB" to "Ursa Minor Beta").
+- Final count: 61 unique clients.
+- Total Revenue (revenue_last_year): €1,059,764.79.
+
+2. CLIENTS TO FOLLOW UP (10 Active clients with no order since the start of 7418)
+- Studio Zenith (Ursa Minor Beta)
+- Studio Quasar (Ursa Minor Beta)
+- Counter Zenith (Ursa Minor Beta)
+- Workshop Eclipse (Han Wavel)
+- Boutique of the North (Han Wavel)
+- Space Zenith (Betelgeuse V)
+- Gallery Arcturus (Bételgeuse V)
+- Decor Sirius (Bételgeuse V)
+- Space Comet (Ursa Minor Beta)
+- Studio Celestial (Betelgeuse V)
+
+3. RECOMMENDATIONS
+1. Focus on the Betelgeuse V market: This planet generates the highest total revenue. The top 5 clients alone account for a significant portion of the €1M total, so retaining them is critical.
+2. Reactivate inactive clients: A significant percentage of clients (approx 20%) are marked as inactive. Launching a targeted email campaign to these clients could recover lost revenue.
+3. Follow up on the 10 active clients with no recent orders: Since they are still marked as active but have no orders since early 7418, a direct call from the sales team is needed to understand if they are facing issues or switching to competitors.

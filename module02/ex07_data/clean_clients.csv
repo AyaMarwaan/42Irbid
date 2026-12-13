@@ -1,0 +1,64 @@
+id,client_name,planet,last_order,revenue_last_year,status,contact
+1007,Gallery Arcturus,Bételgeuse V,2017-10-12,0.0,active,gallery.arcturus@mail.gal
+1003,Studio Zenith,Betelgeuse V,7417-03-08,0.0,active,studio.zenith@mail.gal
+1014,Decor Sirius,Bételgeuse V,2017-05-25,0.0,inactive,decor.sirius@mail.gal
+1020,Studio Quasar,Ursa Minor Beta,"November 04, 7417",0.0,active,studio.quasar@mail.gal
+1032,House of the North,Magrathea,2018-06-19,19623.58,active,house.of.the.north@mail.gal
+1062,Lights Celestial,Santraginus V,"April 27, 7418",2693.98,inactive,lights.celestial@mail.gal
+1025,Studio of the North,Ursa Minor Beta,19/05/7418,1879.41,active,studio.of.the.north@mail.gal
+1041,Gallery Celestial,Santraginus V,2018-05-28,42260.8,active,
+1046,Decor Aurora,Vogsphere,22/07/7418,4562.95,active,decor.aurora@mail.gal
+1002,Space Zenith,Betelgeuse V,2017-03-16,0.0,active,
+1023,Counter Zenith,Ursa Minor Beta,17/02/7417,0.0,active,counter.zenith@mail.gal
+1029,Workshop of the North,Ursa Minor Beta,2018-04-19,5962.76,active,workshop.of.the.north@mail.gal
+1053,Workshop Eclipse,Han Wavel,20/01/7417,0.0,active,workshop.eclipse@mail.gal
+1054,Boutique of the North,Han Wavel,2016-06-04,0.0,active,boutique.of.the.north@mail.gal
+1068,Workshop Vega,Santraginus V,03/06/7418,12766.57,active,workshop.vega@mail.gal
+1050,Boutique Comet,Vogsphere,2018-01-05,52794.26,active,
+1016,Gallery Sirius,Ursa Minor Beta,04/01/7418,2711.62,inactive,gallery.sirius@mail.gal
+1043,Decor Stellar,Santraginus V,7418-02-13,18125.84,inactive,decor.stellar@mail.gal
+1042,Decor Arcturus,Santraginus V,09/02/7418,83963.23,active,
+1028,Bazaar Comet,Ursa Minor Beta,7418-09-06,7018.03,active,bazaar.comet@mail.gal
+1060,Counter Celestial,Han Wavel,21/04/7418,7761.83,active,counter.celestial@mail.gal
+1056,Boutique Stellar,Han Wavel,"January 22, 7418",15270.87,active,boutique.stellar@mail.gal
+1045,Lights Arcturus,Vogsphere,2018-05-18,80642.4,active,lights.arcturus@mail.gal
+1055,Lights of the North,Han Wavel,"July 25, 7418",4611.51,active,
+1058,Workshop Andromeda,Han Wavel,"October 22, 7418",5005.43,active,workshop.andromeda@mail.gal
+1037,Studio Orion,Santraginus V,08/11/7418,4723.4,active,studio.orion@mail.gal
+1044,Bazaar Eclipse,Santraginus V,"January 29, 7418",74358.1,active,bazaar.eclipse@mail.gal
+1067,LIGHTS ORION,Bételgeuse V,27/06/7418,80896.51,active,lights.orion@mail.gal
+1004,Workshop Nebula,Betelgeuse V,7418-10-09,8679.1,inactive,workshop.nebula@mail.gal
+1049,Space Arcturus,Vogsphere,2018-03-01,28991.99,active,space.arcturus@mail.gal
+1001,House Stellar,Betelgeuse V,02/07/7418,7061.63,active,house.stellar@mail.gal
+1038,Studio Vega,Santraginus V,7418-09-26,8060.35,active,studio.vega@mail.gal
+1052,Bazaar Pulsar,Han Wavel,"October 11, 7418",26815.06,inactive,
+1036,Counter Pulsar,Magrathea,7418-05-04,1572.52,active,counter.pulsar@mail.gal
+1026,Counter Quasar,Ursa Minor Beta,26/05/7418,5110.19,active,counter.quasar@mail.gal
+1015,Decor Pulsar,Ursa Minor Beta,"September 20, 7418",35852.6,active,decor.pulsar@mail.gal
+1010,Gallery Nebula,Betelgeuse V,"April 24, 7418",17308.27,active,gallery.nebula@mail.gal
+1030,Space of the North,Ursa Minor Beta,03/01/7418,21257.12,active,space.of.the.north@mail.gal
+1008,Lights Orion,Betelgeuse V,"June 27, 7418",80896.51,active,lights.orion@mail.gal
+1022,Space Comet,Ursa Minor Beta,05/11/7417,0.0,active,
+1061,House Stellar,Han Wavel,2018-06-11,7420.0,active,house.stellar.hanwavel@mail.gal
+1031,Workshop Aurora,Magrathea,"September 28, 7417",0.0,inactive,workshop.aurora@mail.gal
+1064,BOUTIQUE STELLAR,Han Wavel,2018-01-22,15270.87,active,boutique.stellar@mail.gal
+1011,Decor Eclipse,Bételgeuse V,7418-09-16,5884.39,active,decor.eclipse@mail.gal
+1018,Studio Sirius,Ursa Minor Beta,12/06/7418,2443.2,active,studio.sirius@mail.gal
+1033,Decor Orion,Magrathea,"September 10, 7418",46638.44,inactive,
+1034,Workshop Celestial,Magrathea,7418-12-11,11247.76,active,
+1024,House Nebula,Ursa Minor Beta,"February 15, 7418",2936.93,inactive,house.nebula@mail.gal
+1035,Boutique Celestial,Magrathea,2018-01-11,26768.18,active,boutique.celestial@mail.gal
+1051,Boutique Zenith,Vogsphere,2018-03-26,3329.88,inactive,boutique.zenith@mail.gal
+1009,Bazaar Nebula,Betelgeuse V,"August 23, 7418",7663.52,active,bazaar.nebula@mail.gal
+1013,Studio Celestial,Betelgeuse V,2017-08-23,0.0,active,studio.celestial@mail.gal
+1012,Bazaar Andromeda,Betelgeuse V,2018-07-20,22176.37,inactive,bazaar.andromeda@mail.gal
+1027,Decor Zenith,Ursa Minor Beta,7418-04-10,73084.88,active,decor.zenith@mail.gal
+1048,Boutique Quasar,Vogsphere,2018-05-17,56025.24,active,boutique.quasar@mail.gal
+1021,House Vega,Ursa Minor Beta,2018-09-05,15939.0,active,house.vega@mail.gal
+1019,Lights Vega,Ursa Minor Beta,2018-11-12,24328.55,active,lights.vega@mail.gal
+1059,Counter Orion,Han Wavel,2018-06-25,12816.31,inactive,counter.orion@mail.gal
+1006,Lights Sirius,Betelgeuse V,27/11/7418,3670.41,active,lights.sirius@mail.gal
+1017,Decor Nebula,Ursa Minor Beta,7417-10-07,0.0,active,decor.nebula@mail.gal
+1047,Workshop Comet,Vogsphere,"October 20, 7418",17527.58,active,workshop.comet@mail.gal
+1005,Boutique Pulsar,Bételgeuse V,7418-06-19,28368.2,active,boutique.pulsar@mail.gal
+1057,Space Vega,Han Wavel,7418-11-26,3154.04,active,space.vega@mail.gal
